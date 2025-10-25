@@ -1,0 +1,39 @@
+.sticky_menu_wrapper {
+  z-index: 0;
+  background-color: transparent;
+  flex-direction: column;
+  height: 400px;
+  margin-bottom: 0;
+  padding: 0 24px 0 0;
+  display: flex;
+  position: sticky;
+  top: 182px;
+  overflow: auto;
+}
+
+.sticky_menu_item {
+  color: #696969;
+  margin-bottom: 12px;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.6;
+  text-decoration: none;
+  transition: color .2s;
+}
+
+.sticky_menu_item:hover {
+  color: #4c14e9;
+}
+
+.sticky_menu_item.w--current {
+  cursor: pointer;
+  color: #4c14e9;
+}
+
+@media screen and (max-width: 991px) {
+  .sticky_menu_wrapper {
+    flex-direction: row;
+    height: auto;
+    display: none;
+  }
+}

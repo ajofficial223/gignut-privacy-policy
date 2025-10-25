@@ -1,0 +1,58 @@
+.privacy_section {
+  background-color: var(--light-purple);
+  margin-top: 0;
+  padding: 100px 20px;
+}
+
+.container {
+  z-index: 2;
+  text-align: left;
+  flex: 0 auto;
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-top: 0;
+  padding-bottom: 0;
+  display: block;
+  position: relative;
+}
+
+.privacy_grid {
+  grid-column-gap: 0px;
+  grid-template: "Lateral-Menu Content"
+  / .5fr 1.25fr;
+  display: grid;
+}
+
+@media screen and (max-width: 991px) {
+  .privacy_grid {
+    grid-template: "Lateral-Menu"
+                   "Content"
+                   / 1fr;
+    margin-top: 0;
+    display: flex;
+  }
+  
+  .privacy_section {
+    margin-top: 99px;
+    padding-top: 80px;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .privacy_section {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+@media screen and (max-width: 479px) {
+  .privacy_section {
+    margin-top: 78px;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}

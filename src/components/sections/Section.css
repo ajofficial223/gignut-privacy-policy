@@ -1,0 +1,266 @@
+.divider {
+  background-color: #69696926;
+  border-radius: 2px;
+  width: 100%;
+  height: 1px;
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.privacy-bloc {
+  align-items: stretch;
+  display: flex;
+}
+
+.privacy-bloc.our-role,
+.privacy-bloc.collect-data,
+.privacy-bloc.datatype,
+.privacy-bloc.how_and_why,
+.privacy-bloc.privacy_choices_rights,
+.privacy-bloc.data_storage,
+.privacy-bloc.third_parties,
+.privacy-bloc.cookies {
+  flex-direction: column;
+}
+
+.header_section_wrapper {
+  align-items: flex-start;
+  display: flex;
+}
+
+.privacy_icon {
+  width: auto;
+  max-width: 32px;
+  height: auto;
+  max-height: 32px;
+  margin-right: 16px;
+}
+
+.privacy_icon.top-margin {
+  margin-top: 6px;
+  display: none;
+}
+
+.privacy_icon.top-margin.big {
+  margin-top: 10px;
+}
+
+h4 {
+  color: var(--black);
+  margin-top: 8px;
+  margin-bottom: 8px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.content_wrapper {
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 0;
+  padding-left: 40px;
+  display: flex;
+}
+
+p {
+  color: var(--dim-grey);
+  text-align: left;
+  margin-bottom: 16px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+@media screen and (max-width: 767px) {
+  .content_wrapper {
+    padding-left: 40px;
+  }
+}
+
+/* Data Table Styles */
+.datatable_mobile {
+  display: none;
+}
+
+.small_data_table {
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  display: flex;
+}
+
+.small_dt_header {
+  background-color: #6969691a;
+  border-radius: 8px;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+  display: flex;
+}
+
+.small_datatable_header_atom {
+  justify-content: center;
+  width: 25%;
+  padding: 8px;
+  display: flex;
+}
+
+.small_datatable_header_atom.action {
+  justify-content: flex-start;
+  width: 50%;
+  padding: 16px;
+}
+
+.small_datatable_line {
+  justify-content: flex-start;
+  width: 100%;
+  display: flex;
+}
+
+.small_datatable_line_atom {
+  justify-content: center;
+  align-items: center;
+  width: 25%;
+  padding: 16px;
+  display: flex;
+}
+
+.small_datatable_line_atom.action {
+  justify-content: flex-start;
+  width: 50%;
+}
+
+.datatable_category_name {
+  color: #696969;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 12px;
+  display: flex;
+}
+
+.datatable_category_name.center {
+  color: #696969;
+  text-align: center;
+  font-size: 15px;
+  line-height: 25px;
+}
+
+.datatable_text {
+  color: #696969;
+  margin-bottom: 0;
+  padding: 0;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.check {
+  background-color: transparent;
+  border-radius: 0;
+  width: 16px;
+  height: 16px;
+}
+
+.check.on {
+  background-color: transparent;
+  background-image: url('../../assets/Check.svg');
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 0;
+  width: 16px;
+  height: 16px;
+}
+
+.check.off {
+  background-color: transparent;
+  background-image: url('../../assets/Cross.svg');
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 14px;
+}
+
+.divider.datatable {
+  width: 100%;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+/* Item Icon Styles */
+.item_icon_wrapper {
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  align-items: flex-start;
+  margin-top: 12px;
+  margin-bottom: 12px;
+  padding-left: 0;
+  display: flex;
+}
+
+.item_icon_text {
+  flex-direction: column;
+  margin-left: 0;
+  display: flex;
+}
+
+.item_icon_header {
+  flex-direction: row-reverse;
+  align-items: flex-start;
+  display: flex;
+}
+
+h5 {
+  margin-top: 8px;
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+@media screen and (max-width: 991px) {
+  .datatable_mobile {
+    display: none;
+  }
+  
+  .small_data_table {
+    display: none;
+  }
+  
+  .small_data_table._2 {
+    display: flex;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .datatable_mobile {
+    width: 100%;
+    display: block;
+  }
+  
+  .small_data_table {
+    width: 100%;
+    display: block;
+  }
+}
+
+@media screen and (max-width: 479px) {
+  .content_wrapper {
+    flex: 1;
+    padding-left: 24px;
+  }
+  
+  .privacy_icon {
+    max-width: 16px;
+    max-height: 16px;
+    margin-right: 8px;
+  }
+  
+  .privacy_icon.top-margin {
+    margin-top: 12px;
+  }
+  
+  .privacy_icon.top-margin.big {
+    margin-top: 15px;
+  }
+}
